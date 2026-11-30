@@ -28,7 +28,6 @@ Framed from the perspective of a **Music Director & Audio Mixing Engineer**, thi
 
 ```text
 ├── EDA_PROJECT_SPOTIFY_TRACKS.ipynb                           # Master executed Jupyter Notebook (all 9 figures & statistical tests)
-├── Exploratory Data Analysis of Spotify Tracks.pdf            # Publication-ready PDF report answering all 42 research questions
 ├── Spotify_Tracks_EDA_Presentation.pptx                       # Executive 18-slide consulting presentation deck
 ├── README.md                                                  # Project overview, setup, and summary documentation
 ├── spotify_data_description.csv                               # Feature dictionary describing all 22 attributes
